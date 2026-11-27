@@ -1,5 +1,3 @@
 Hello there
 
 First Change
-
-Codex was here
